@@ -1,0 +1,92 @@
+{
+  "thresholds": [
+    {
+      "id": 1,
+      "fuelTankType": "Type A",
+      "minAverage": 10,
+      "maxAverage": 20
+    },
+    {
+      "id": 2,
+      "fuelTankType": "Type B",
+      "minAverage": 12,
+      "maxAverage": 22
+    },
+    {
+      "id": 3,
+      "fuelTankType": "Type C",
+      "minAverage": 15,
+      "maxAverage": 25
+    },
+    {
+      "id": 4,
+      "fuelTankType": "Type D",
+      "minAverage": 18,
+      "maxAverage": 28
+    }
+  ],
+  "efficiency-records": [
+    {
+      "id": 1,
+      "busId": "BUS-001",
+      "fuelTankType": "Type A",
+      "averageKmPerGallon": 15.5,
+      "calculatedAt": "2025-10-10T10:00:00.000Z"
+    },
+    {
+      "id": 2,
+      "busId": "BUS-002",
+      "fuelTankType": "Type A",
+      "averageKmPerGallon": 9.2,
+      "calculatedAt": "2025-10-11T11:30:00.000Z"
+    },
+    {
+      "id": 3,
+      "busId": "BUS-101",
+      "fuelTankType": "Type B",
+      "averageKmPerGallon": 18.1,
+      "calculatedAt": "2025-10-12T09:00:00.000Z"
+    },
+    {
+      "id": 4,
+      "busId": "BUS-201",
+      "fuelTankType": "Type C",
+      "averageKmPerGallon": 28.5,
+      "calculatedAt": "2025-10-13T14:00:00.000Z"
+    },
+    {
+      "id": 5,
+      "busId": "BUS-001",
+      "fuelTankType": "Type A",
+      "averageKmPerGallon": 16.2,
+      "calculatedAt": "2025-10-14T08:00:00.000Z"
+    },
+    {
+      "id": 6,
+      "busId": "BUS-301",
+      "fuelTankType": "Type D",
+      "averageKmPerGallon": 14,
+      "calculatedAt": "2025-10-14T23:17:15.817Z"
+    }
+  ],
+  "issues": [
+    {
+      "id": 1,
+      "busId": "BUS-002",
+      "issueType": "Fuel Tank Issue",
+      "registeredAt": "2025-10-11T11:30:05.000Z"
+    },
+    {
+      "id": 2,
+      "busId": "BUS-201",
+      "issueType": "Fuel Tank Issue",
+      "registeredAt": "2025-10-13T14:00:05.000Z"
+    },
+    {
+      "id": 3,
+      "busId": "BUS-301",
+      "issueType": "Fuel Tank Issue",
+      "registeredAt": "2025-10-14T23:17:15.840Z"
+    }
+  ]
+}

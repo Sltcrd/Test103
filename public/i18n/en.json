@@ -1,0 +1,33 @@
+{
+  "toolbar": {
+    "home": "Home",
+    "fuelEfficiency": "Fuel Efficiency"
+  },
+  "home": {
+    "title": "Home",
+    "content": "Welcome to HALO Maintenance",
+    "efficiencyAnalytics": "Efficiency Analytics"
+  },
+  "fuelEfficiency": {
+    "title": "Fuel Efficiency Records",
+    "addRecord": "Add a Fuel Efficiency Record",
+    "busId": "Bus Identifier",
+    "tankType": "Fuel Tank Type",
+    "avgKmpg": "Average Km per Gallon",
+    "addButton": "Add Record",
+    "recordSuccess": "Record successfully created",
+    "invalidTankType": "Invalid Fuel Tank Type"
+  },
+  "pageNotFound": {
+    "title": "Page Not Found",
+    "content": "The requested path <strong>{{path}}</strong> was not found.",
+    "goHome": "Go to Home"
+  },
+  "analyticsCard": {
+    "busesCount": "Buses Count",
+    "avgKmpg": "Average Km Per Gallon",
+    "reportedIssues": "Reported Issues",
+    "lastReport": "Last Report",
+    "noIssues": "No issues"
+  }
+}

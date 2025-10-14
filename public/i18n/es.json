@@ -1,0 +1,33 @@
+{
+  "toolbar": {
+    "home": "Inicio",
+    "fuelEfficiency": "Eficiencia de Combustible"
+  },
+  "home": {
+    "title": "Inicio",
+    "content": "Bienvenido a Mantenimiento HALO",
+    "efficiencyAnalytics": "Analíticas de Eficiencia"
+  },
+  "fuelEfficiency": {
+    "title": "Registros de Eficiencia de Combustible",
+    "addRecord": "Agregar un Registro de Eficiencia",
+    "busId": "Identificador del Bus",
+    "tankType": "Tipo de Tanque de Combustible",
+    "avgKmpg": "Promedio de Km por Galón",
+    "addButton": "Agregar Registro",
+    "recordSuccess": "Registro creado exitosamente",
+    "invalidTankType": "Tipo de Tanque de Combustible inválido"
+  },
+  "pageNotFound": {
+    "title": "Página no encontrada",
+    "content": "La ruta solicitada <strong>{{path}}</strong> no fue encontrada.",
+    "goHome": "Ir a Inicio"
+  },
+  "analyticsCard": {
+    "busesCount": "Cantidad de Buses",
+    "avgKmpg": "Promedio de Km por Galón",
+    "reportedIssues": "Problemas Reportados",
+    "lastReport": "Último Reporte",
+    "noIssues": "Sin problemas"
+  }
+}

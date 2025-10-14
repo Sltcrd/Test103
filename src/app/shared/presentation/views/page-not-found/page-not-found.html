@@ -1,0 +1,5 @@
+<div>
+  <h2>{{ 'pageNotFound.title' | translate }}</h2>
+  <p [innerHTML]="'pageNotFound.content' | translate:{ path: invalidPath }"></p>
+  <a mat-raised-button color="primary" routerLink="/home">{{ 'pageNotFound.goHome' | translate }}</a>
+</div>

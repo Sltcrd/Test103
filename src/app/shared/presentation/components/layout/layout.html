@@ -1,0 +1,15 @@
+<mat-toolbar color="primary">
+  <mat-toolbar-row>
+    <img [src]="logoUrl" alt="FIRSTstudent Logo" height="40" style="margin-right: 16px;">
+    <span>HALO Maintenance</span>
+
+    <span class="spacer"></span>
+
+    <a mat-button routerLink="/home">{{ 'toolbar.home' | translate }}</a>
+    <a mat-button routerLink="/maintenance/efficiency-records/new">{{ 'toolbar.fuelEfficiency' | translate }}</a>
+
+    <app-language-switcher></app-language-switcher>
+  </mat-toolbar-row>
+</mat-toolbar>
+
+<router-outlet></router-outlet>

@@ -1,0 +1,11 @@
+<div class="container">
+  <h1>{{ 'home.title' | translate }}</h1>
+  <p>{{ 'home.content' | translate }}</p>
+
+  <h2>{{ 'home.efficiencyAnalytics' | translate }}</h2>
+  <mat-grid-list cols="2" rowHeight="250px" gutterSize="20px">
+    <mat-grid-tile *ngFor="let tankType of fuelTankTypes()">
+      <app-fuel-tank-type-efficiency [fuelTankType]="tankType"></app-fuel-tank-type-efficiency>
+    </mat-grid-tile>
+  </mat-grid-list>
+</div>
